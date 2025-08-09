@@ -50,7 +50,7 @@ st.markdown("Explore dados salariais na área de dados nos últimos anos. Utiliz
 
 # --- Métricas Principais (KPIs) ---
 
-st.subheader("Mértricas gerais (Salário anual em USD)")
+st.subheader("Métricas gerais (Salário anual em USD)")
 
 if not df_filtrado.empty:
     salario_medio = df_filtrado['usd'].mean()
